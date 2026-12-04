@@ -22,7 +22,7 @@ If the user passes a date, use that newsletter. Otherwise use the latest one who
 
 Gmail tools are in the `plugin-gmail-gmail` namespace. If the namespace needs auth, call `mcp_auth`, then discover tool schemas before calling them.
 
-Search the signed-in inbox for the weekly packing list: `has:attachment` plus a phrase from the letter, such as `activités complémentaires`, and the date constraint. Do not write the sender address, the recipient list, or message ids into the repo or the reply. Read the message as `PLAIN_TEXT` for the body and attachment names. Attachment bytes are not in that response. Fetch `RAW`, base64url-decode it, and walk the MIME parts with Python's `email` package. Write the files under `/tmp`, never in the repo.
+Class mail is the Gmail label `label:🇫🇷-eoi-2026` (display name « 🇫🇷 EOI 2026 »; the operator uses hyphens where the name has spaces). Search that label for the weekly packing list: `label:🇫🇷-eoi-2026 has:attachment` plus the date constraint. Do not write the sender address, the recipient list, or message ids into the repo or the reply. Read the message as `PLAIN_TEXT` for the body and attachment names. Attachment bytes are not in that response. Fetch `RAW`, base64url-decode it, and walk the MIME parts with Python's `email` package. Write the files under `/tmp`, never in the repo.
 
 ## 2. Sort each attachment once
 
