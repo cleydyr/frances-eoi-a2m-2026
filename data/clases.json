@@ -258,5 +258,33 @@
       "2026-11-24-c15-pronom-en-exercices",
       "2026-11-24-c15-pronom-en"
     ]
+  },
+  {
+    "number": 16,
+    "date": "2026-12-01",
+    "did": [
+      "Compréhension orale « Manger chez des amis »",
+      "Dialogue « Aller dîner chez un ami »"
+    ],
+    "files": [
+      "2026-12-01-c16-comprehension-manger-chez-des-amis",
+      "2026-12-01-c16-manger-chez-des-amis"
+    ]
+  },
+  {
+    "number": 17,
+    "date": "2026-12-03",
+    "did": [
+      "Compréhension orale « Manger chez des amis »",
+      "Dialogue « Aller dîner chez un ami »"
+    ],
+    "homework": [
+      "Escribir « Répondre à un message d'un ami » (unas 80 palabras): aceptar el picnic, ofrecerse a ayudar y decir qué vais a llevar."
+    ],
+    "files": [
+      "2026-12-01-c16-comprehension-manger-chez-des-amis",
+      "2026-12-01-c16-manger-chez-des-amis",
+      "2026-12-03-c17-repondre-a-un-ami"
+    ]
   }
 ]
