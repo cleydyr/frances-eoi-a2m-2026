@@ -22,7 +22,7 @@
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "ajv-keywords": "^5.1.0",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "browser-sync": "^3.0.4",
     "gh-pages": "^6.3.0",
     "puppeteer": "^25.19.0"
